@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Lullock — a lantern-constellation wind-down</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b0e24; }
+  body { font-family: Georgia, "Times New Roman", serif; }
+  #sky { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: grab; }
+  #sky.dragging { cursor: grabbing; }
+  #hint {
+    position: fixed; left: 0; right: 0; bottom: 18px; text-align: center;
+    color: rgba(214, 210, 235, 0.62); font-size: 14px; letter-spacing: 0.04em;
+    pointer-events: none; text-shadow: 0 1px 8px rgba(0,0,0,0.6);
+  }
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="720"></canvas>
+<div id="hint">drag a ring, or use &larr; &rarr; to turn it &middot; press space to settle it when the lanterns meet the stars</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
